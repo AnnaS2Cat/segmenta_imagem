@@ -44,7 +44,7 @@ segmenta_imagem/
 
 ---
 
-## 🚀 Como rodar o projeto
+## Como rodar o projeto
 
 ### 1. Clone o repositório
 
